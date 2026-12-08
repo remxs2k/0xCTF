@@ -1,0 +1,14 @@
+.env
+.env.*
+!.env.example
+vendor/
+.vscode/
+.idea/
+
+# Operating system
+.DS_Store
+Thumbs.db
+
+*.log
+uploads/challenges/*
+*.tmp
