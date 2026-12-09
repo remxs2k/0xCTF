@@ -149,7 +149,7 @@ input {
 .sidebar-navigation {
     display: flex;
     flex-direction: column;
-    gap: 5px;
+    gap: 1px;
 }
 
 .nav-section {
