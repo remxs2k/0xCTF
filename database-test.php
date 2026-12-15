@@ -35,10 +35,6 @@ $databaseInfo = $statement->fetch();
         <p>Database: <?= htmlspecialchars($databaseInfo['database_name']) ?></p>
         <p>User: <?= htmlspecialchars($databaseInfo['database_user']) ?></p>
 
-    <?php else: ?>
-
-        <h2><?= htmlspecialchars($error) ?></h2>
-
     <?php endif; ?>
 
 </body>

@@ -42,7 +42,7 @@ input {
 
 
 
-.app-layout {
+.main-layout {
     display: flex;
     min-height: 100vh;
 }

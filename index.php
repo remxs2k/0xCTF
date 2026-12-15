@@ -15,29 +15,20 @@ $pageTitle = 'Dashboard';
     <link rel="stylesheet" href="assets/css/style.css">
 </head>
 
+
+
 <body>
 
-<div class="app-layout">
+<div class="main-layout">
 
-    <?php require_once __DIR__ . '/includes/sidebar.php'; ?>
+    <!--<?php require_once __DIR__ . '/includes/sidebar.php'; ?>-->
 
     <main class="main-content">
 
         <header class="topbar">
 
             <div class="topbar-search">
-                <span>⌕</span>
                 <input type="search" placeholder="Search challenges, labs, users...">
-            </div>
-
-            <div class="topbar-user">
-
-                <div class="small-avatar">A</div>
-
-                <div>
-                    <strong>0xAlice</strong>
-                    <span>Beginner</span>
-                </div>
             </div>
 
         </header>
@@ -55,7 +46,7 @@ $pageTitle = 'Dashboard';
                 <article class="stat-card red">
                     <span class="stat-icon">⚑</span>
                     <div>
-                        <strong>24</strong>
+                        <strong>3</strong>
                         <span>Total Challenges</span>
                     </div>
                 </article>
