@@ -4,23 +4,15 @@ declare(strict_types=1);
 
 require_once __DIR__ . '/includes/database.php';
 
-try {
-    $connection = db();
+$connection = db();
 
-    $statement = $connection->query(
-        'SELECT VERSION() AS version,
-                DATABASE() AS database_name,
-                CURRENT_USER() AS database_user'
-    );
+$result = $connection->query(
+    'SELECT VERSION() AS version,
+            DATABASE() AS database_name,
+            CURRENT_USER() AS database_user'
+);
 
-    $databaseInfo = $statement->fetch();
-
-} catch (PDOException $exception) {
-    error_log($exception->getMessage());
-
-    http_response_code(500);
-    $error = 'Database connection failed.';
-}
+$databaseInfo = $statement->fetch();
 
 ?>
 
